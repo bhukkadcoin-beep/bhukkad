@@ -1,47 +1,90 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-<title>$BHUK</title>
+
+<title>$BHUK — Stay Hungry</title>
 
 <style>
 
 body{
+margin:0;
 font-family:Arial;
-background:#ff8a00;
+background:linear-gradient(#ff8a00,#ffb347);
 color:white;
 text-align:center;
-margin:0;
-}
-
-.hero{
-padding:100px 20px;
+overflow-x:hidden;
 }
 
 h1{
 font-size:60px;
+margin:10px;
+}
+
+.hero{
+padding:120px 20px;
 }
 
 button{
 background:white;
 color:#ff8a00;
 border:none;
-padding:15px 25px;
+padding:15px 30px;
 font-size:18px;
-border-radius:10px;
+border-radius:12px;
 cursor:pointer;
 }
 
 .section{
-padding:60px 20px;
+padding:80px 20px;
 }
 
 .card{
 background:white;
 color:#333;
-max-width:600px;
+max-width:700px;
 margin:auto;
-padding:25px;
+padding:30px;
+border-radius:12px;
+}
+
+.coin{
+font-size:30px;
+background:white;
+color:#ff8a00;
+display:inline-block;
+padding:15px 25px;
+border-radius:20px;
+margin:20px;
+}
+
+.bone{
+position:fixed;
+top:-50px;
+font-size:30px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(-100px)}
+100%{transform:translateY(120vh)}
+}
+
+.counter{
+font-size:40px;
+margin-top:20px;
+}
+
+.meme{
+width:250px;
 border-radius:10px;
+margin:10px;
+}
+
+footer{
+background:#333;
+padding:40px;
+margin-top:60px;
 }
 
 </style>
@@ -56,32 +99,123 @@ border-radius:10px;
 
 <h3>The hungriest memecoin on the streets 🐕</h3>
 
-<p>CA: NOT LIVE YET</p>
+<div class="coin">
+CA: NOT LIVE YET 🍖
+</div>
+
+<br>
 
 <button onclick="window.location.href='https://t.me/+en-lhT0BNlwyNTk1'">
-Join Telegram
+Join The Hungry Pack
 </button>
 
 </div>
 
 <div class="section">
 
-<h2>Who is Bhukkad?</h2>
+<h2>🐕 Who is Bhukkad?</h2>
 
 <div class="card">
 
-Bhukkad is a street dog.
+Bhukkad is not a rich dog.
 
-No rich owner.  
-No fancy collar.
+No fancy owner.  
+No diamond collar.
 
-Just hunger.
+Just **hunger**.
 
-Stay hungry. 🍖
+Hunger to win.  
+Hunger to build.  
+Hunger to make the strongest memecoin pack.
+
+If you're hungry too…
+
+Welcome to **$BHUK** 🍖
 
 </div>
 
 </div>
+
+<div class="section">
+
+<h2>🐾 OG Strays Counter</h2>
+
+<div class="counter" id="counter">18</div>
+
+<p>OG Strays Joined</p>
+
+</div>
+
+<div class="section">
+
+<h2>😂 Bhukkad Memes</h2>
+
+<img class="meme" src="https://i.imgur.com/Qr71crq.png">
+<img class="meme" src="https://i.imgur.com/Z6X5Y0A.png">
+<img class="meme" src="https://i.imgur.com/4AiXzf8.jpeg">
+
+</div>
+
+<div class="section">
+
+<h2>🚨 Fake Token Warning</h2>
+
+<div class="card">
+
+If anyone sends you a **$BHUK contract address**
+
+IT IS FAKE.
+
+The **real CA will ONLY be posted here**.
+
+Stay hungry.
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>🎮 Bone Clicker</h2>
+
+<p>Feed Bhukkad</p>
+
+<button onclick="feed()">🍖 Feed</button>
+
+<div id="score">0 bones eaten</div>
+
+</div>
+
+<footer>
+
+$BHUK  
+The streets will eat first.
+
+</footer>
+
+<script>
+
+let score=0
+
+function feed(){
+score++
+document.getElementById("score").innerText=score+" bones eaten"
+}
+
+function createBone(){
+const bone=document.createElement("div")
+bone.className="bone"
+bone.innerHTML="🍖"
+bone.style.left=Math.random()*100+"vw"
+bone.style.animationDuration=(3+Math.random()*5)+"s"
+document.body.appendChild(bone)
+
+setTimeout(()=>bone.remove(),8000)
+}
+
+setInterval(createBone,800)
+
+</script>
 
 </body>
 </html>
