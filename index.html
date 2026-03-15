@@ -2,7 +2,6 @@
 <html>
 
 <head>
-
 <title>$BHUK — Stay Hungry</title>
 
 <style>
@@ -22,7 +21,12 @@ margin:10px;
 }
 
 .hero{
-padding:120px 20px;
+padding:80px 20px;
+}
+
+.hero img{
+width:220px;
+margin-top:20px;
 }
 
 button{
@@ -58,6 +62,8 @@ border-radius:20px;
 margin:20px;
 }
 
+/* FALLING BONES */
+
 .bone{
 position:fixed;
 top:-50px;
@@ -68,6 +74,21 @@ animation:fall linear infinite;
 @keyframes fall{
 0%{transform:translateY(-100px)}
 100%{transform:translateY(120vh)}
+}
+
+/* RUNNING DOG */
+
+.runner{
+position:fixed;
+bottom:40px;
+left:-200px;
+animation:run 12s linear infinite;
+font-size:50px;
+}
+
+@keyframes run{
+0%{left:-200px}
+100%{left:110%}
 }
 
 .counter{
@@ -88,7 +109,6 @@ margin-top:60px;
 }
 
 </style>
-
 </head>
 
 <body>
@@ -103,7 +123,9 @@ margin-top:60px;
 CA: NOT LIVE YET 🍖
 </div>
 
-<br>
+<img src="bhukkad.png">
+
+<br><br>
 
 <button onclick="window.location.href='https://t.me/+en-lhT0BNlwyNTk1'">
 Join The Hungry Pack
@@ -126,9 +148,7 @@ Just **hunger**.
 
 Hunger to win.  
 Hunger to build.  
-Hunger to make the strongest memecoin pack.
-
-If you're hungry too…
+Hunger to build the strongest memecoin pack.
 
 Welcome to **$BHUK** 🍖
 
@@ -140,7 +160,7 @@ Welcome to **$BHUK** 🍖
 
 <h2>🐾 OG Strays Counter</h2>
 
-<div class="counter" id="counter">18</div>
+<div class="counter">18</div>
 
 <p>OG Strays Joined</p>
 
@@ -162,11 +182,11 @@ Welcome to **$BHUK** 🍖
 
 <div class="card">
 
-If anyone sends you a **$BHUK contract address**
+If someone sends you a **$BHUK contract address**
 
 IT IS FAKE.
 
-The **real CA will ONLY be posted here**.
+The real CA will **ONLY appear here**.
 
 Stay hungry.
 
@@ -176,9 +196,7 @@ Stay hungry.
 
 <div class="section">
 
-<h2>🎮 Bone Clicker</h2>
-
-<p>Feed Bhukkad</p>
+<h2>🎮 Feed Bhukkad</h2>
 
 <button onclick="feed()">🍖 Feed</button>
 
@@ -192,6 +210,8 @@ $BHUK
 The streets will eat first.
 
 </footer>
+
+<div class="runner">🐕💰</div>
 
 <script>
 
